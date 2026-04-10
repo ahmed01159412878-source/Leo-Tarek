@@ -968,36 +968,10 @@
     <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
     <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore-compat.js"></script>
 
-    <script>
-      // كود التكوين الخاص بمشروعك
-      const firebaseConfig = {
-        apiKey: "AIzaSyBHNwI8sCIg-2byUjDtgg9-buQxJSqz_eA",
-        authDomain: "mohamedismail-2e2b5.firebaseapp.com",
-        projectId: "mohamedismail-2e2b5",
-        storageBucket: "mohamedismail-2e2b5.firebasestorage.app",
-        messagingSenderId: "874063502308",
-        appId: "1:874063502308:web:cb9b4a3d8640ff60df85f1",
-        measurementId: "G-G32RQWJJ05"
-      };
+<script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore-compat.js"></script>
 
- // بدء تشغيل Firebase
-      firebase.initializeApp(firebaseConfig);
-      const db = firebase.firestore();
-
-      // اختبار إرسال البيانات
-      db.collection("students").add({
-        name: "Ahmed Tarek",
-        status: "Online",
-        time: new Date()
-      })
-      .then(function() {
-        console.log("Success!");
-      })
-      .catch(function(error) {
-        console.error("Error: ", error);
-      });
-    </script>
-    <script src="javas.js"></script>
+    <script src="firebase-config.js"></script>
 </body>
 
 </html>
