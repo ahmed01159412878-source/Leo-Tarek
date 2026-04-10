@@ -980,21 +980,21 @@
         measurementId: "G-G32RQWJJ05"
       };
 
-  // بدء تشغيل Firebase
+ // بدء تشغيل Firebase
       firebase.initializeApp(firebaseConfig);
       const db = firebase.firestore();
 
-      // اختبار سريع لإرسال بيانات
+      // اختبار إرسال البيانات
       db.collection("students").add({
         name: "Ahmed Tarek",
         status: "Online",
         time: new Date()
       })
-      .then(() => {
-        console.log("تم الربط بنجاح!");
+      .then(function() {
+        console.log("Success!");
       })
-      .catch((error) => {
-        console.error("خطأ في الربط: ", error);
+      .catch(function(error) {
+        console.error("Error: ", error);
       });
     </script>
     <script src="javas.js"></script>
